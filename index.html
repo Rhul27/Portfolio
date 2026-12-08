@@ -64,7 +64,7 @@
 "worksFor":[{"@type":"Organization","name":"Earnestroi Technology"},{"@type":"Organization","name":"Dynavids","url":"https://app.dynavids.com"}],
 "alumniOf":[{"@type":"CollegeOrUniversity","name":"Alamuri Ratnamala Institute of Engineering and Technology"},{"@type":"EducationalOrganization","name":"Thakur Polytechnic"}],
 "address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressRegion":"Maharashtra","addressCountry":"IN"},
-"sameAs":["https://github.com/Rhul27","https://www.linkedin.com/in/rg272000","https://app.dynavids.com"],
+"sameAs":["https://github.com/Rhul27","https://www.linkedin.com/in/rg272000","https://app.dynavids.com","https://aigenlio.com/","https://echosocially.com/","https://multisocially.com/"],
 "knowsAbout":["Large Language Models","Generative AI","Retrieval-Augmented Generation","LangGraph","LangChain","Agentic AI","Multi-Agent Systems","Vector Databases","LLM Evaluation","RAGAS","FastAPI","Python","Redis","Celery","Kafka","MongoDB","Docker","AWS"]},
 {"@type":"WebSite","@id":"https://rg27.in/#website","url":"https://rg27.in/","name":"Rahul Gond · AI Engineer","publisher":{"@id":"https://rg27.in/#person"},"inLanguage":"en-IN"},
 {"@type":"ProfilePage","url":"https://rg27.in/","name":"Rahul Gond | AI Engineer Portfolio","mainEntity":{"@id":"https://rg27.in/#person"}}
@@ -630,19 +630,29 @@ body{transition:background .3s,color .3s}
           </div>
         </div>
       </article>
+      <article class="card proj reveal" data-cat="genai">
+        <div class="proj-top"><div class="picon"><i class="fas fa-shapes"></i></div><span class="pkind">Live · All-in-one AI</span></div>
+        <h3>Aigenlio: AI Tools for Everyone</h3>
+        <p>An all-in-one AI platform that brings chat, image, video and document tools together in one place for everyday users.</p>
+        <ul><li>AI chat assistant powered by LLMs</li><li>Image and video generation tools</li><li>Document AI tools for working with files</li><li>One account and one workspace for every tool</li></ul>
+        <div class="tags"><span class="tag">LLMs</span><span class="tag">Image Gen</span><span class="tag">Video Gen</span><span class="tag">Document AI</span></div>
+        <div class="plinks"><a href="https://aigenlio.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square"></i> Visit Site</a></div>
+      </article>
       <article class="card proj reveal" data-cat="backend">
-        <div class="proj-top"><div class="picon"><i class="fab fa-telegram"></i></div><span class="pkind">Automation Platform</span></div>
+        <div class="proj-top"><div class="picon"><i class="fab fa-telegram"></i></div><span class="pkind">Live · Telegram Outreach</span></div>
         <h3>EchoSocialy: Telegram Automation</h3>
         <p>Backend for a multi-account Telegram automation platform: onboard accounts, extract members and messages, and run scheduled campaigns.</p>
         <ul><li>Account onboarding and session management via Telethon</li><li>Member/message extraction and scheduled campaign execution</li><li>Simulator and deployment workflows as async background jobs</li><li>Per-account state in MongoDB, rate-limit-aware retries, separate user and admin services</li></ul>
         <div class="tags"><span class="tag">FastAPI</span><span class="tag">Telethon</span><span class="tag">MongoDB</span><span class="tag">AsyncIO</span></div>
+        <div class="plinks"><a href="https://echosocially.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square"></i> Visit Site</a></div>
       </article>
       <article class="card proj reveal" data-cat="backend">
-        <div class="proj-top"><div class="picon"><i class="fas fa-fingerprint"></i></div><span class="pkind">Desktop Product · Building</span></div>
+        <div class="proj-top"><div class="picon"><i class="fas fa-fingerprint"></i></div><span class="pkind">Live · Antidetect Browser</span></div>
         <h3>MultiSocially: Antidetect Browser</h3>
         <p>A MultiLogin/GoLogin-style browser that runs isolated profiles, each with its own fingerprint, proxy and persistent session, for teams managing many accounts.</p>
         <ul><li>User API for profiles, proxies and teams</li><li>Cloud agent plus downloadable local agents for Windows and macOS</li><li>Agents connect to the platform API to launch, sync and manage profiles</li></ul>
         <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Chromium</span><span class="tag">Docker</span></div>
+        <div class="plinks"><a href="https://multisocially.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square"></i> Visit Site</a></div>
       </article>
       <article class="card proj reveal" data-cat="genai backend">
         <div class="proj-top"><div class="picon"><i class="fas fa-video"></i></div><span class="pkind">Founder · Live SaaS</span></div>
@@ -652,7 +662,7 @@ body{transition:background .3s,color .3s}
         <div class="tags"><span class="tag">OpenRouter</span><span class="tag">Celery</span><span class="tag">React</span><span class="tag">FFmpeg</span></div>
         <div class="plinks"><a href="https://app.dynavids.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Open App</a><a href="#dynavids" class="btn btn-sm">Case study</a></div>
       </article>
-      <article class="card proj reveal" data-cat="agents">
+      <article class="card proj wide reveal" data-cat="agents">
         <div class="proj-top"><div class="picon"><i class="fas fa-terminal"></i></div><span class="pkind">LLM Agent · Tool Use</span></div>
         <h3>AI DevOps Assistant</h3>
         <p>Turns plain-English DevOps requests into Bash commands and runs them on remote servers over SSH.</p>
@@ -878,11 +888,12 @@ const KB=[
  [/contact|email|hire|reach|phone|call/,'Email <a href="mailto:27rg2000@gmail.com">27rg2000@gmail.com</a> or call +91 90821 46470. He\'s also on <a href="https://www.linkedin.com/in/rg272000" target="_blank">LinkedIn</a>.'],
  [/location|relocat|remote|where|based/,'Based in Mumbai, India, and open to remote, hybrid or relocation.'],
  [/education|degree|college/,'B.E. in Information Technology (2023) and a Diploma in IT (2020), both in Mumbai.'],
- [/project/,'Highlights: Dynavids (live AI video SaaS), a RAG Evaluation &amp; Observability Framework (RAGAS), EchoSocialy (Telegram automation), MultiSocially (antidetect browser) and the AI DevOps Assistant. See <a href="#projects">Projects</a>.'],
+ [/project/,'Highlights: Dynavids (live AI video SaaS), <a href="https://aigenlio.com/" target="_blank">Aigenlio</a> (all-in-one AI tools), a RAG Evaluation &amp; Observability Framework (RAGAS), <a href="https://echosocially.com/" target="_blank">EchoSocialy</a> (Telegram automation), <a href="https://multisocially.com/" target="_blank">MultiSocially</a> (antidetect browser) and the AI DevOps Assistant. See <a href="#projects">Projects</a>.'],
  [/available|notice|open|join/,'Yes, he\'s open to AI / LLM / GenAI Engineer roles and available for full-time work with a 30-day notice period.'],
  [/eval|ragas|judge|metric|quality|langsmith/,'He builds LLM evaluation into the workflow: RAGAS metrics (faithfulness, answer relevancy, context precision/recall) on golden and synthetic datasets, LLM-as-judge checks, LangSmith tracing and CI gates that fail a build when quality drops.'],
- [/telegram|echosocial|telethon|automation/,'<b>EchoSocialy</b> is a Telegram automation backend (FastAPI, Telethon, MongoDB): account sessions, member/message extraction, scheduled campaigns and async simulator/deployment jobs.'],
- [/multisocial|antidetect|browser|fingerprint|profile/,'<b>MultiSocially</b> is a MultiLogin/GoLogin-style antidetect browser: isolated profiles with their own fingerprint and proxy, a user API, and cloud plus local agents for Windows and macOS.'],
+ [/aigenlio|genlio|all-in-one|tools/,'<b>Aigenlio</b> is his all-in-one AI platform with chat, image, video and document tools in one place. <a href="https://aigenlio.com/" target="_blank">aigenlio.com</a>'],
+ [/telegram|echosocial|telethon|automation/,'<b>EchoSocialy</b> is a Telegram automation backend (FastAPI, Telethon, MongoDB): account sessions, member/message extraction, scheduled campaigns and async simulator/deployment jobs. <a href="https://echosocially.com/" target="_blank">echosocially.com</a>'],
+ [/multisocial|antidetect|browser|fingerprint|profile/,'<b>MultiSocially</b> is a MultiLogin/GoLogin-style antidetect browser: isolated profiles with their own fingerprint and proxy, a user API, and cloud plus local agents for Windows and macOS. <a href="https://multisocially.com/" target="_blank">multisocially.com</a>'],
 ];
 const askBody=$('#askBody'),ask=$('#ask');
 const say=(h,who='bot')=>{const m=document.createElement('div');m.className='msg '+who;m.innerHTML=h;askBody.appendChild(m);askBody.scrollTop=askBody.scrollHeight};
@@ -902,6 +913,7 @@ const cmds=[
  ['fas fa-house','Go to Home',go('#home')],['fas fa-video','Go to Dynavids',go('#dynavids')],['fas fa-briefcase','Go to Experience',go('#experience')],
  ['fas fa-layer-group','Go to Projects',go('#projects')],['fab fa-github','Go to GitHub repos',go('#github')],['fas fa-code','Go to Stack',go('#skills')],['fas fa-envelope','Go to Contact',go('#contact')],
  ['fas fa-file-arrow-down','Choose a resume',()=>openRes(true)],['fas fa-play','Open Dynavids app',open('https://app.dynavids.com')],
+ ['fas fa-shapes','Open Aigenlio',open('https://aigenlio.com/')],['fab fa-telegram','Open EchoSocialy',open('https://echosocially.com/')],['fas fa-fingerprint','Open MultiSocially',open('https://multisocially.com/')],
  ['fab fa-linkedin','Open LinkedIn',open('https://www.linkedin.com/in/rg272000')],['fab fa-github','Open GitHub profile',open('https://github.com/Rhul27')],
  ['fas fa-paper-plane','Send email',()=>{location.href='mailto:27rg2000@gmail.com'}],['fas fa-copy','Copy email',()=>$('#copyEmail').click()],
  ['fas fa-circle-half-stroke','Toggle theme',()=>tb.click()],['fas fa-wand-magic-sparkles','Ask about Rahul',()=>openAsk(true)]];
