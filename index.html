@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rahul Gond | AI Engineer · LLM Agents, RAG &amp; GenAI · Founder of Dynavids</title>
 <meta name="description" content="Rahul Gond is an AI Engineer in Mumbai with 3+ years building production LLM agents, RAG pipelines and Python backends (LangGraph, LangChain, FastAPI). Founder of Dynavids. Open to AI / LLM Engineer roles.">
-<meta name="keywords" content="Rahul Gond, rg27, AI Engineer, LLM Engineer, Generative AI Engineer, GenAI Engineer, Applied AI Engineer, Machine Learning Engineer, Agentic AI, AI Agents, Multi-Agent Systems, LangGraph, LangChain, RAG, Retrieval Augmented Generation, Vector Search, OpenRouter, Prompt Engineering, Python Developer, Python Backend Engineer, FastAPI, Celery, Redis, Kafka, MongoDB, Docker, AWS, Dynavids, AI Video Generation, AI Engineer Mumbai, AI Engineer India, Hire AI Engineer, Portfolio">
+<meta name="keywords" content="Rahul Gond, rg27, AI Engineer, LLM Engineer, Generative AI Engineer, GenAI Engineer, Applied AI Engineer, Machine Learning Engineer, Agentic AI, AI Agents, Multi-Agent Systems, LangGraph, LangChain, RAG, Retrieval Augmented Generation, Vector Search, OpenRouter, Prompt Engineering, Python Developer, Python Backend Engineer, LLM Evaluation, RAGAS, LangSmith, Telegram Automation, FastAPI, Celery, Redis, Kafka, MongoDB, Docker, AWS, Dynavids, AI Video Generation, AI Engineer Mumbai, AI Engineer India, Hire AI Engineer, Portfolio">
 <meta name="author" content="Rahul Gond">
 <meta name="creator" content="Rahul Gond">
 <meta name="publisher" content="Rahul Gond">
@@ -32,7 +32,7 @@
 <meta property="og:locale" content="en_IN">
 <meta property="og:url" content="https://rg27.in/">
 <meta property="og:title" content="Rahul Gond | AI Engineer · LLM Agents &amp; RAG">
-<meta property="og:description" content="3+ years building production LLM agents, RAG and Python backends. AI Engineer on a platform with 20K+ users and 50K+ bots. Founder of Dynavids. Open to roles.">
+<meta property="og:description" content="3+ years building production LLM agents, RAG and Python backends. Built AI for a platform with 20K+ users and 50K+ bots. Founder of Dynavids. Open to roles.">
 <meta property="og:image" content="https://rg27.in/og-image.png">
 <meta property="og:image:secure_url" content="https://rg27.in/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -65,7 +65,7 @@
 "alumniOf":[{"@type":"CollegeOrUniversity","name":"Alamuri Ratnamala Institute of Engineering and Technology"},{"@type":"EducationalOrganization","name":"Thakur Polytechnic"}],
 "address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressRegion":"Maharashtra","addressCountry":"IN"},
 "sameAs":["https://github.com/Rhul27","https://www.linkedin.com/in/rg272000","https://app.dynavids.com"],
-"knowsAbout":["Large Language Models","Generative AI","Retrieval-Augmented Generation","LangGraph","LangChain","Agentic AI","Multi-Agent Systems","Vector Databases","FastAPI","Python","Redis","Celery","Kafka","MongoDB","Docker","AWS"]},
+"knowsAbout":["Large Language Models","Generative AI","Retrieval-Augmented Generation","LangGraph","LangChain","Agentic AI","Multi-Agent Systems","Vector Databases","LLM Evaluation","RAGAS","FastAPI","Python","Redis","Celery","Kafka","MongoDB","Docker","AWS"]},
 {"@type":"WebSite","@id":"https://rg27.in/#website","url":"https://rg27.in/","name":"Rahul Gond · AI Engineer","publisher":{"@id":"https://rg27.in/#person"},"inLanguage":"en-IN"},
 {"@type":"ProfilePage","url":"https://rg27.in/","name":"Rahul Gond | AI Engineer Portfolio","mainEntity":{"@id":"https://rg27.in/#person"}}
 ]}
@@ -198,6 +198,9 @@ nav.scrolled{background:rgba(7,8,12,.78);backdrop-filter:blur(14px);border-botto
 .proj.hide{display:none}
 .proj-top{display:flex;justify-content:space-between;align-items:center}
 .picon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--line2);color:var(--a1);font-size:1.15rem}
+.proj.wide{grid-column:1/-1}.proj.wide .pcols{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:start}@media(max-width:760px){.proj.wide .pcols{grid-template-columns:1fr}}
+.mbars{display:grid;gap:10px;margin-top:4px}.mbar{font-family:var(--mono);font-size:.78rem;color:var(--muted)}.mbar div{height:6px;border-radius:6px;background:var(--line);margin-top:5px;overflow:hidden}.mbar span{display:block;height:100%;width:0;background:var(--grad);border-radius:6px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}.in .mbar span{width:var(--w)}
+.res-li small{margin-left:auto;font-family:var(--mono);font-size:.72rem;color:var(--dim)}
 .pkind{font-family:var(--mono);font-size:.74rem;color:var(--dim)}
 .proj h3{font-size:1.18rem;font-weight:700}
 .proj p{color:var(--muted);font-size:.94rem}
@@ -439,7 +442,7 @@ body{transition:background .3s,color .3s}
       <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a href="Rahul_Gond_Resume.pdf" class="nav-cta" target="_blank" rel="noopener">Resume</a></li>
+      <li><a href="Rahul_Gond_Resume.pdf" class="nav-cta" data-resume>Resume</a></li>
     </ul>
   </div>
 </nav>
@@ -453,10 +456,10 @@ body{transition:background .3s,color .3s}
         <div class="status"><span class="dot"></span>Open to AI / LLM roles<span class="hide-sm">&nbsp;· Remote or relocation</span></div>
         <h1>Rahul Gond</h1>
         <div class="role">&gt; <b id="typed"></b><span class="caret"></span></div>
-        <p class="hero-lead">AI Engineer with <strong>3+ years</strong> shipping production LLM agents, RAG pipelines and Python backends. I build the <strong>AI for a trading-bot platform serving 20K+ users and 50K+ bots</strong> at Earnestroi, and I'm the founder of <strong>Dynavids</strong>, a live AI video-generation SaaS.</p>
+        <p class="hero-lead">AI Engineer with <strong>3+ years</strong> shipping production LLM agents, RAG pipelines and Python backends. At Earnestroi I built the <strong>AI for a trading-bot platform that served 20K+ users and 50K+ bots</strong>. I founded <strong>Dynavids</strong>, a live AI video-generation SaaS, and I measure LLM quality with <strong>RAGAS-based evaluation</strong> before anything ships.</p>
         <div class="hero-btns">
           <a href="#projects" class="btn btn-primary"><i class="fas fa-layer-group"></i> View Work</a>
-          <a href="Rahul_Gond_Resume.pdf" class="btn" target="_blank" rel="noopener"><i class="fas fa-file-arrow-down"></i> Resume</a>
+          <button class="btn" data-resume type="button"><i class="fas fa-file-arrow-down"></i> Resume</button>
           <a href="https://app.dynavids.com" class="btn" target="_blank" rel="noopener"><i class="fas fa-play"></i> Try Dynavids</a>
         </div>
         <div class="socials">
@@ -473,19 +476,19 @@ body{transition:background .3s,color .3s}
     </div>
     <div class="stats">
       <div class="card stat reveal"><div class="num grad" data-count="3" data-suffix="+">3+</div><div class="lbl">Years in AI &amp; backend</div></div>
-      <div class="card stat reveal"><div class="num grad" data-count="20" data-suffix="K+">20K+</div><div class="lbl">Users on platforms I build</div></div>
+      <div class="card stat reveal"><div class="num grad" data-count="20" data-suffix="K+">20K+</div><div class="lbl">Users on platforms I've built</div></div>
       <div class="card stat reveal"><div class="num grad" data-count="50" data-suffix="K+">50K+</div><div class="lbl">Trading bots handled</div></div>
       <div class="card stat reveal"><div class="num grad" data-count="10" data-suffix="+">10+</div><div class="lbl">LLMs orchestrated in prod</div></div>
     </div>
     <div class="now">
-      <div class="card nowc reveal"><div class="eyebrow">// Building now</div><p>Scaling <b>Dynavids</b>: smarter scene planning, faster rendering and cheaper per-video model routing.</p></div>
-      <div class="card nowc reveal"><div class="eyebrow">// At work</div><p>LLM agents and RAG for a trading-bot platform with <b>20K+ users</b> and <b>50K+ bots</b>.</p></div>
-      <div class="card nowc reveal"><div class="eyebrow">// Looking for</div><p>AI / LLM / GenAI Engineer roles. Remote, hybrid or relocation, <b>available for full-time</b>.</p></div>
+      <div class="card nowc reveal"><div class="eyebrow">// Building now</div><p>Scaling <b>Dynavids</b> and building <b>MultiSocially</b>, an antidetect multi-profile browser with cloud and local agents.</p></div>
+      <div class="card nowc reveal"><div class="eyebrow">// Focus</div><p>LLM agents, RAG and <b>evaluation</b>: RAGAS, LLM-as-judge and CI quality gates that catch regressions early.</p></div>
+      <div class="card nowc reveal"><div class="eyebrow">// Looking for</div><p>AI / LLM / GenAI Engineer roles. Remote, hybrid or relocation. <b>Full-time, 30-day notice</b>.</p></div>
     </div>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="mtrack"><span><i class="fas fa-diagram-project"></i>LangGraph</span><span><i class="fas fa-link"></i>LangChain</span><span><i class="fas fa-database"></i>RAG</span><span><i class="fas fa-robot"></i>Agentic AI</span><span><i class="fas fa-bolt"></i>FastAPI</span><span><i class="fab fa-python"></i>Python</span><span><i class="fas fa-layer-group"></i>Celery</span><span><i class="fas fa-server"></i>Redis</span><span><i class="fas fa-stream"></i>Kafka</span><span><i class="fas fa-leaf"></i>MongoDB</span><span><i class="fab fa-docker"></i>Docker</span><span><i class="fab fa-aws"></i>AWS</span><span><i class="fas fa-route"></i>OpenRouter</span><span><i class="fab fa-react"></i>React</span><span><i class="fas fa-diagram-project"></i>LangGraph</span><span><i class="fas fa-link"></i>LangChain</span><span><i class="fas fa-database"></i>RAG</span><span><i class="fas fa-robot"></i>Agentic AI</span><span><i class="fas fa-bolt"></i>FastAPI</span><span><i class="fab fa-python"></i>Python</span><span><i class="fas fa-layer-group"></i>Celery</span><span><i class="fas fa-server"></i>Redis</span><span><i class="fas fa-stream"></i>Kafka</span><span><i class="fas fa-leaf"></i>MongoDB</span><span><i class="fab fa-docker"></i>Docker</span><span><i class="fab fa-aws"></i>AWS</span><span><i class="fas fa-route"></i>OpenRouter</span><span><i class="fab fa-react"></i>React</span></div></div>
+<div class="marquee" aria-hidden="true"><div class="mtrack"><span><i class="fas fa-diagram-project"></i>LangGraph</span><span><i class="fas fa-link"></i>LangChain</span><span><i class="fas fa-database"></i>RAG</span><span><i class="fas fa-robot"></i>Agentic AI</span><span><i class="fas fa-bolt"></i>FastAPI</span><span><i class="fab fa-python"></i>Python</span><span><i class="fas fa-layer-group"></i>Celery</span><span><i class="fas fa-server"></i>Redis</span><span><i class="fas fa-stream"></i>Kafka</span><span><i class="fas fa-leaf"></i>MongoDB</span><span><i class="fab fa-docker"></i>Docker</span><span><i class="fab fa-aws"></i>AWS</span><span><i class="fas fa-route"></i>OpenRouter</span><span><i class="fab fa-react"></i>React</span><span><i class="fas fa-gauge-high"></i>RAGAS</span><span><i class="fab fa-telegram"></i>Telethon</span><span><i class="fas fa-diagram-project"></i>LangGraph</span><span><i class="fas fa-link"></i>LangChain</span><span><i class="fas fa-database"></i>RAG</span><span><i class="fas fa-robot"></i>Agentic AI</span><span><i class="fas fa-bolt"></i>FastAPI</span><span><i class="fab fa-python"></i>Python</span><span><i class="fas fa-layer-group"></i>Celery</span><span><i class="fas fa-server"></i>Redis</span><span><i class="fas fa-stream"></i>Kafka</span><span><i class="fas fa-leaf"></i>MongoDB</span><span><i class="fab fa-docker"></i>Docker</span><span><i class="fab fa-aws"></i>AWS</span><span><i class="fas fa-route"></i>OpenRouter</span><span><i class="fab fa-react"></i>React</span><span><i class="fas fa-gauge-high"></i>RAGAS</span><span><i class="fab fa-telegram"></i>Telethon</span></div></div>
 
 <!-- DYNAVIDS -->
 <section id="dynavids">
@@ -560,10 +563,10 @@ body{transition:background .3s,color .3s}
           <div class="when">Oct 2024 – Present</div>
         </div>
         <ul>
-          <li>Build AI for a trading-bot platform (<a href="https://myaipro.ai" target="_blank" rel="noopener" class="grad">myaipro.ai</a>) handling <b>20K+ users</b> and <b>50K+ active bots</b>.</li>
-          <li>Design <b>LangGraph / LangChain agents</b> for real-time market analysis with tool calling, structured outputs and stateful orchestration.</li>
-          <li>Implement <b>RAG and vector-search</b> pipelines that ground agent decisions in market and domain data.</li>
-          <li>Ship event-driven services on FastAPI, Redis, Celery and Kafka, plus risk automation (TP/SL, liquidation), monitored with Prometheus and Grafana.</li>
+          <li>Built AI for a crypto trading-bot platform that handled <b>20K+ users</b> and <b>50K+ active bots</b>.</li>
+          <li>Designed <b>LangGraph / LangChain agents</b> for real-time market analysis with tool calling, structured outputs and stateful orchestration.</li>
+          <li>Implemented <b>RAG and vector-search</b> pipelines that grounded agent decisions in market and domain data.</li>
+          <li>Shipped event-driven services on FastAPI, Redis, Celery and Kafka, plus risk automation (TP/SL, liquidation), monitored with Prometheus and Grafana.</li>
         </ul>
         <div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Vector Search</span><span class="tag">Kafka</span><span class="tag">AWS</span></div>
         <div class="sub">
@@ -598,65 +601,64 @@ body{transition:background .3s,color .3s}
   <div class="container">
     <div class="sec-head reveal">
       <div class="eyebrow">// Projects</div>
-      <h2>Agents, RAG &amp; real-time systems</h2>
-      <p>Selected builds. Each one ships with a live demo or real users.</p>
+      <h2>Agents, evals &amp; automation systems</h2>
+      <p>Selected builds across GenAI, LLM evaluation and backend automation.</p>
     </div>
     <div class="filters reveal">
       <button class="filter active" data-f="all">All</button>
+      <button class="filter" data-f="genai">GenAI &amp; Evals</button>
       <button class="filter" data-f="agents">Agents</button>
-      <button class="filter" data-f="rag">RAG</button>
-      <button class="filter" data-f="backend">Backend</button>
+      <button class="filter" data-f="backend">Backend &amp; Automation</button>
     </div>
     <div class="pgrid">
+      <article class="card proj wide reveal" data-cat="genai">
+        <div class="proj-top"><div class="picon"><i class="fas fa-gauge-high"></i></div><span class="pkind">LLM Evaluation · New</span></div>
+        <div class="pcols">
+          <div>
+            <h3>RAG Evaluation &amp; Observability Framework</h3>
+            <p>An evaluation harness that scores RAG pipelines before they ship, so prompt and retriever changes become measurable decisions instead of guesses.</p>
+            <ul><li>RAGAS metrics on a curated golden dataset plus synthetic test sets</li><li>Benchmarks chunking, embeddings, hybrid search (BM25 + vector) and re-ranking side by side</li><li>LLM-as-judge checks and CI gates that fail a build when quality drops</li><li>LangSmith tracing of latency, tokens and cost on every run</li></ul>
+            <div class="tags"><span class="tag">RAGAS</span><span class="tag">LangChain</span><span class="tag">LangSmith</span><span class="tag">Qdrant</span><span class="tag">FastAPI</span><span class="tag">GitHub Actions</span></div>
+          </div>
+          <div class="mbars" aria-label="Metrics tracked">
+            <div class="eyebrow">// what every run measures</div>
+            <div class="mbar">faithfulness<div><span style="--w:100%"></span></div></div>
+            <div class="mbar">answer_relevancy<div><span style="--w:100%"></span></div></div>
+            <div class="mbar">context_precision<div><span style="--w:100%"></span></div></div>
+            <div class="mbar">context_recall<div><span style="--w:100%"></span></div></div>
+            <div class="mbar">latency · tokens · cost<div><span style="--w:100%"></span></div></div>
+          </div>
+        </div>
+      </article>
+      <article class="card proj reveal" data-cat="backend">
+        <div class="proj-top"><div class="picon"><i class="fab fa-telegram"></i></div><span class="pkind">Automation Platform</span></div>
+        <h3>EchoSocialy: Telegram Automation</h3>
+        <p>Backend for a multi-account Telegram automation platform: onboard accounts, extract members and messages, and run scheduled campaigns.</p>
+        <ul><li>Account onboarding and session management via Telethon</li><li>Member/message extraction and scheduled campaign execution</li><li>Simulator and deployment workflows as async background jobs</li><li>Per-account state in MongoDB, rate-limit-aware retries, separate user and admin services</li></ul>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Telethon</span><span class="tag">MongoDB</span><span class="tag">AsyncIO</span></div>
+      </article>
+      <article class="card proj reveal" data-cat="backend">
+        <div class="proj-top"><div class="picon"><i class="fas fa-fingerprint"></i></div><span class="pkind">Desktop Product · Building</span></div>
+        <h3>MultiSocially: Antidetect Browser</h3>
+        <p>A MultiLogin/GoLogin-style browser that runs isolated profiles, each with its own fingerprint, proxy and persistent session, for teams managing many accounts.</p>
+        <ul><li>User API for profiles, proxies and teams</li><li>Cloud agent plus downloadable local agents for Windows and macOS</li><li>Agents connect to the platform API to launch, sync and manage profiles</li></ul>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Chromium</span><span class="tag">Docker</span></div>
+      </article>
+      <article class="card proj reveal" data-cat="genai backend">
+        <div class="proj-top"><div class="picon"><i class="fas fa-video"></i></div><span class="pkind">Founder · Live SaaS</span></div>
+        <h3>Dynavids</h3>
+        <p>AI video-generation platform with an 8-stage multi-model pipeline, credit billing and programmatic rendering.</p>
+        <ul><li>10+ LLMs with per-stage routing and cost tracking</li><li>Source ingestion from PDFs, web and GitHub with guardrails</li><li>150+ users and 1,000+ videos generated</li></ul>
+        <div class="tags"><span class="tag">OpenRouter</span><span class="tag">Celery</span><span class="tag">React</span><span class="tag">FFmpeg</span></div>
+        <div class="plinks"><a href="https://app.dynavids.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Open App</a><a href="#dynavids" class="btn btn-sm">Case study</a></div>
+      </article>
       <article class="card proj reveal" data-cat="agents">
         <div class="proj-top"><div class="picon"><i class="fas fa-terminal"></i></div><span class="pkind">LLM Agent · Tool Use</span></div>
         <h3>AI DevOps Assistant</h3>
         <p>Turns plain-English DevOps requests into Bash commands and runs them on remote servers over SSH.</p>
         <ul><li>LangGraph agent with local models via Ollama</li><li>Command review and guardrails before execution</li><li>Microservice architecture with a Streamlit UI</li></ul>
         <div class="tags"><span class="tag">LangGraph</span><span class="tag">Ollama</span><span class="tag">Streamlit</span><span class="tag">SSH</span></div>
-        <div class="plinks">
-          <a href="https://devopsassistant-1.streamlit.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Live Demo</a>
-          <a href="https://github.com/Rhul27/DevOpsAssistant" target="_blank" rel="noopener" class="btn btn-sm"><i class="fab fa-github"></i> Code</a>
-        </div>
-      </article>
-      <article class="card proj reveal" data-cat="agents">
-        <div class="proj-top"><div class="picon"><i class="fas fa-user-tie"></i></div><span class="pkind">Multi-Agent System</span></div>
-        <h3>HireRoute: Multi-Agent Interview Prep</h3>
-        <p>A technical-interview simulator where interviewer, evaluator and feedback agents run role-specific mock interviews.</p>
-        <ul><li>Agents coordinate through shared LangGraph state</li><li>Structured scoring and actionable feedback</li><li>Redis sessions, Dockerized deployment</li></ul>
-        <div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">Redis</span><span class="tag">Docker</span></div>
-        <div class="plinks"><a href="https://hireroute1.web.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Live Demo</a></div>
-      </article>
-      <article class="card proj reveal" data-cat="backend agents">
-        <div class="proj-top"><div class="picon"><i class="fas fa-chart-line"></i></div><span class="pkind">Production · 20K+ users</span></div>
-        <h3>Smart AlgoTrading Platform</h3>
-        <p>AI-augmented trading-bot platform with backtesting and execution engines and market-data ingestion, built at Earnestroi.</p>
-        <ul><li>Handles 20K+ users and 50K+ active bots</li><li>Event-driven with Kafka and Redis; latency-optimized</li><li>LLM agents for market analysis, plus TP/SL risk automation</li></ul>
-        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Kafka</span><span class="tag">Redis</span><span class="tag">Backtesting</span></div>
-        <div class="plinks"><a href="https://myaipro.ai/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square"></i> Visit</a></div>
-      </article>
-      <article class="card proj reveal" data-cat="rag">
-        <div class="proj-top"><div class="picon"><i class="fas fa-file-lines"></i></div><span class="pkind">RAG · In progress</span></div>
-        <h3>AI Document Q&amp;A System</h3>
-        <p>A document QA bot that answers with source citations and streams responses.</p>
-        <ul><li>Semantic chunking with OpenAI embeddings</li><li>ChromaDB vector search and context assembly</li><li>Source-cited answers to reduce hallucinations</li></ul>
-        <div class="tags"><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">OpenAI</span><span class="tag">Streaming</span></div>
-        <div class="plinks"><span class="btn btn-sm" style="cursor:default;opacity:.7"><i class="fas fa-hammer"></i> Work in progress</span></div>
-      </article>
-      <article class="card proj reveal" data-cat="agents backend">
-        <div class="proj-top"><div class="picon"><i class="fas fa-database"></i></div><span class="pkind">LLM Agent · Tool Calling</span></div>
-        <h3>Natural Language to Database Agent</h3>
-        <p>Turns natural-language requests into validated CRUD operations through structured tool calls.</p>
-        <ul><li>Separate parse, validate and execute nodes</li><li>Blocks unsafe or ambiguous writes</li></ul>
-        <div class="tags"><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span></div>
-      </article>
-      <article class="card proj reveal" data-cat="rag backend">
-        <div class="proj-top"><div class="picon"><i class="fas fa-video"></i></div><span class="pkind">Founder · Live SaaS</span></div>
-        <h3>Dynavids</h3>
-        <p>AI video-generation platform with an 8-stage multi-model pipeline, credit billing and programmatic rendering.</p>
-        <ul><li>10+ LLMs with per-stage routing and cost tracking</li><li>Source ingestion from PDFs, web and GitHub</li></ul>
-        <div class="tags"><span class="tag">OpenRouter</span><span class="tag">Celery</span><span class="tag">React</span><span class="tag">FFmpeg</span></div>
-        <div class="plinks"><a href="https://app.dynavids.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Open App</a><a href="#dynavids" class="btn btn-sm">Case study</a></div>
+        <div class="plinks"><a href="https://github.com/Rhul27/DevOpsAssistant" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> Code</a></div>
       </article>
     </div>
   </div>
@@ -681,11 +683,11 @@ body{transition:background .3s,color .3s}
       <h2>Tools I use in production</h2>
     </div>
     <div class="sgrid">
-      <div class="card scard reveal"><h3><i class="fas fa-brain"></i>LLM &amp; GenAI</h3><div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Agentic AI</span><span class="tag">Tool Calling</span><span class="tag">Structured Outputs</span><span class="tag">Prompt Engineering</span><span class="tag">OpenRouter</span><span class="tag">LangSmith</span><span class="tag">Hugging Face</span><span class="tag">Fine-tuning</span></div></div>
-      <div class="card scard reveal"><h3><i class="fas fa-magnifying-glass-chart"></i>Retrieval</h3><div class="tags"><span class="tag">Embeddings</span><span class="tag">Vector Search</span><span class="tag">ChromaDB</span><span class="tag">Qdrant</span><span class="tag">Pinecone</span><span class="tag">Weaviate</span><span class="tag">Sentence-Transformers</span></div></div>
-      <div class="card scard reveal"><h3><i class="fas fa-server"></i>Backend</h3><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">AsyncIO</span><span class="tag">Pydantic</span><span class="tag">REST</span><span class="tag">WebSockets</span><span class="tag">JWT</span></div></div>
-      <div class="card scard reveal"><h3><i class="fas fa-diagram-project"></i>Distributed &amp; Data</h3><div class="tags"><span class="tag">Celery</span><span class="tag">Kafka</span><span class="tag">Redis Pub/Sub</span><span class="tag">MongoDB</span><span class="tag">SQL</span><span class="tag">Dask</span><span class="tag">Ray</span></div></div>
-      <div class="card scard reveal"><h3><i class="fas fa-microchip"></i>ML / DL</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">scikit-learn</span><span class="tag">XGBoost</span><span class="tag">spaCy</span><span class="tag">OpenCV</span></div></div>
+      <div class="card scard reveal"><h3><i class="fas fa-brain"></i>LLM &amp; GenAI</h3><div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Agentic AI</span><span class="tag">Tool Calling</span><span class="tag">Structured Outputs</span><span class="tag">Prompt Engineering</span><span class="tag">OpenRouter</span><span class="tag">Hugging Face</span><span class="tag">Fine-tuning</span></div></div>
+      <div class="card scard reveal"><h3><i class="fas fa-gauge-high"></i>Evaluation &amp; Observability</h3><div class="tags"><span class="tag">RAGAS</span><span class="tag">LLM-as-judge</span><span class="tag">Golden Datasets</span><span class="tag">Regression Gates</span><span class="tag">LangSmith</span><span class="tag">Tracing</span><span class="tag">Token/Cost Tracking</span></div></div>
+      <div class="card scard reveal"><h3><i class="fas fa-magnifying-glass-chart"></i>Retrieval</h3><div class="tags"><span class="tag">Embeddings</span><span class="tag">Vector Search</span><span class="tag">Hybrid Search</span><span class="tag">Re-ranking</span><span class="tag">Qdrant</span><span class="tag">Pinecone</span><span class="tag">ChromaDB</span></div></div>
+      <div class="card scard reveal"><h3><i class="fas fa-server"></i>Backend</h3><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">AsyncIO</span><span class="tag">Pydantic</span><span class="tag">REST</span><span class="tag">WebSockets</span><span class="tag">JWT</span><span class="tag">Telethon</span></div></div>
+      <div class="card scard reveal"><h3><i class="fas fa-diagram-project"></i>Distributed &amp; Data</h3><div class="tags"><span class="tag">Celery</span><span class="tag">Kafka</span><span class="tag">Redis Pub/Sub</span><span class="tag">MongoDB</span><span class="tag">SQL</span><span class="tag">PyTorch</span><span class="tag">scikit-learn</span><span class="tag">XGBoost</span></div></div>
       <div class="card scard reveal"><h3><i class="fas fa-cloud"></i>Cloud &amp; DevOps</h3><div class="tags"><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">Cloudflare R2</span><span class="tag">Nginx</span><span class="tag">GitHub Actions</span><span class="tag">Linux</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div></div>
     </div>
   </div>
@@ -701,7 +703,7 @@ body{transition:background .3s,color .3s}
     </div>
     <div class="agrid">
       <div class="card acard reveal"><div class="no">01</div><h4>Orchestrate, don't prompt</h4><p>Stateful graphs with clear stages, typed state and structured outputs beat one giant prompt.</p></div>
-      <div class="card acard reveal"><div class="no">02</div><h4>Ground everything</h4><p>Retrieval, source citations and validation keep answers tied to real data.</p></div>
+      <div class="card acard reveal"><div class="no">02</div><h4>Measure, then ship</h4><p>Grounded retrieval plus RAGAS evals and CI quality gates, so regressions never reach users.</p></div>
       <div class="card acard reveal"><div class="no">03</div><h4>Design for failure</h4><p>Retries, persistent jobs, guardrails and human-in-the-loop checkpoints.</p></div>
       <div class="card acard reveal"><div class="no">04</div><h4>Watch the cost</h4><p>Per-stage model routing and token accounting so every request is profitable.</p></div>
     </div>
@@ -729,7 +731,7 @@ body{transition:background .3s,color .3s}
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
         <a href="mailto:27rg2000@gmail.com?subject=Opportunity%20for%20Rahul%20Gond" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Email me</a>
         <button class="btn" id="copyEmail"><i class="fas fa-copy"></i> Copy email</button>
-        <a href="Rahul_Gond_Resume.pdf" class="btn" target="_blank" rel="noopener"><i class="fas fa-file-arrow-down"></i> Resume</a>
+        <button class="btn" data-resume type="button"><i class="fas fa-file-arrow-down"></i> Resume</button>
       </div>
       <div class="cgrid">
         <a class="citem" href="mailto:27rg2000@gmail.com"><i class="fas fa-envelope"></i><div style="min-width:0"><small>Email</small><span>27rg2000@gmail.com</span></div></a>
@@ -758,6 +760,11 @@ body{transition:background .3s,color .3s}
   <form class="ask-f" id="askForm"><input id="askIn" placeholder="e.g. What's his experience with RAG?" autocomplete="off"><button class="icon-btn" aria-label="Send"><i class="fas fa-paper-plane"></i></button></form>
 </div>
 <div class="pal-bg" id="palBg"><div class="card pal"><input id="palIn" placeholder="Type a command or search…" autocomplete="off"><ul id="palList"></ul></div></div>
+<div class="pal-bg" id="resBg"><div class="card pal" role="dialog" aria-label="Choose a resume"><input value="Choose a resume for the role" readonly tabindex="-1" style="cursor:default;font-weight:600"><ul>
+<li class="res-li" data-href="Rahul_Gond_Applied_AI_Engineer_Resume.pdf"><i class="fas fa-robot"></i>Applied AI Engineer<small>PDF · 1 page</small></li>
+<li class="res-li" data-href="Rahul_Gond_Generative_AI_LLM_Engineer_Resume.pdf"><i class="fas fa-brain"></i>Generative AI / LLM Engineer<small>PDF · 1 page</small></li>
+<li class="res-li" data-href="Rahul_Gond_Python_Backend_AI_Platform_Engineer_Resume.pdf"><i class="fas fa-server"></i>Python Backend / AI Platform Engineer<small>PDF · 1 page</small></li>
+</ul></div></div>
 <div class="toast" id="toast">Email copied</div>
 
 <script>
@@ -812,7 +819,9 @@ const lines=[
  'graph.add_edge(<span class="s">"retrieve"</span>, <span class="s">"reason"</span>)',
  '',
  'app = graph.compile(checkpointer=redis)',
- '<span class="c"># serving 20K+ users · 50K+ bots</span>',
+ '',
+ 'scores = evaluate(golden_set, metrics=[<span class="p">faithfulness</span>, <span class="p">context_recall</span>])',
+ '<span class="k">assert</span> scores &gt;= baseline  <span class="c"># CI quality gate</span>',
  '<span class="c">&gt;&gt;&gt;</span> <span class="s">status: shipped ✓</span>'];
 const term=$('#term');
 if(reduce){term.innerHTML=lines.join('<br>')}else{let k=0;const add=()=>{if(k<lines.length){term.innerHTML+=(k?'<br>':'')+lines[k++];setTimeout(add,lines[k-1]===''?120:260)}};setTimeout(add,500)}
@@ -849,7 +858,7 @@ const tt=$('#totop');addEventListener('scroll',()=>tt.classList.toggle('show',sc
 tt.addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
 
 // github repos
-const featured=['DevOpsAssistant','Strategy-BackTesting','error_detect','Crypto_Analysis','Movie-Reco','EDA'];
+const featured=['DevOpsAssistant','error_detect','Crypto_Analysis','Movie-Reco','EDA'];
 fetch('https://api.github.com/users/Rhul27/repos?per_page=100&sort=pushed').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
   const esc=t=>(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   let repos=d.filter(r=>!r.fork&&r.name!=='Rhul27');
@@ -860,17 +869,20 @@ fetch('https://api.github.com/users/Rhul27/repos?per_page=100&sort=pushed').then
 // ask about rahul (rule-based)
 const KB=[
  [/dynavids|video|founder|startup/,'Rahul founded <b>Dynavids</b>, a live AI video-generation SaaS. It has an 8-stage multi-model LLM pipeline (10+ LLMs via OpenRouter), FastAPI + Celery/Redis, credit billing and programmatic rendering. <a href="https://app.dynavids.com" target="_blank">Try it</a>.'],
- [/rag|retriev|vector|embedd/,'He builds RAG in production at Earnestroi (grounding trading agents in market data) and in his Document Q&A project (OpenAI embeddings, ChromaDB, citations, streaming). He has also used Qdrant, Pinecone and Weaviate.'],
- [/agent|langgraph|langchain|multi/,'Agents are his core strength. He builds LangGraph/LangChain agents with tool calling, structured outputs and shared state, e.g. trading-analysis agents, the <a href="https://devopsassistant-1.streamlit.app/" target="_blank">DevOps Assistant</a> and <a href="https://hireroute1.web.app/" target="_blank">HireRoute</a>.'],
- [/experience|years|work|earnestroi|job|current/,'3+ years. AI Engineer at Earnestroi Technology (Oct 2024–present) on a trading-bot platform with 20K+ users and 50K+ bots; Python Engineer there before that (Aug 2023–Oct 2024); ML Intern at Pianalytix in 2023.'],
+ [/rag|retriev|vector|embedd/,'He builds RAG in production at Earnestroi (grounding trading agents in market data) and evaluates it with his RAG Evaluation Framework (RAGAS faithfulness, answer relevancy, context precision/recall, LLM-as-judge, CI gates). Vector DBs: Qdrant, Pinecone, ChromaDB.'],
+ [/agent|langgraph|langchain|multi/,'Agents are his core strength. He builds LangGraph/LangChain agents with tool calling, structured outputs and shared state, e.g. trading-analysis agents at Earnestroi and the <a href="https://github.com/Rhul27/DevOpsAssistant" target="_blank">AI DevOps Assistant</a>.'],
+ [/experience|years|work|earnestroi|job|current/,'3+ years. AI Engineer at Earnestroi Technology (Oct 2024–present), where he built AI for a trading-bot platform that served 20K+ users and 50K+ bots; Python Engineer there before that (Aug 2023–Oct 2024); ML Intern at Pianalytix in 2023.'],
  [/backend|fastapi|redis|kafka|celery|scale|system/,'He builds async Python backends with FastAPI, AsyncIO, Celery, Redis Pub/Sub, Kafka and MongoDB, deployed with Docker on AWS and monitored with Prometheus/Grafana.'],
  [/skill|stack|tech|know/,'LangGraph, LangChain, RAG, agentic AI, OpenRouter, FastAPI, Python, Celery, Redis, Kafka, MongoDB, vector DBs, PyTorch, Docker and AWS. See the <a href="#skills">Stack</a> section.'],
- [/resume|cv/,'You can <a href="Rahul_Gond_Resume.pdf" target="_blank">download his resume here</a>.'],
+ [/resume|cv/,'He has three role-specific resumes: Applied AI, GenAI/LLM and Python Backend. <a href="#" data-resume>Pick one here</a>.'],
  [/contact|email|hire|reach|phone|call/,'Email <a href="mailto:27rg2000@gmail.com">27rg2000@gmail.com</a> or call +91 90821 46470. He\'s also on <a href="https://www.linkedin.com/in/rg272000" target="_blank">LinkedIn</a>.'],
  [/location|relocat|remote|where|based/,'Based in Mumbai, India, and open to remote, hybrid or relocation.'],
  [/education|degree|college/,'B.E. in Information Technology (2023) and a Diploma in IT (2020), both in Mumbai.'],
- [/project/,'Highlights: Dynavids, the AI DevOps Assistant, HireRoute multi-agent interview prep, the Smart AlgoTrading Platform, a RAG Document Q&A system and a Natural Language to Database agent. See <a href="#projects">Projects</a>.'],
- [/available|notice|open/,'Yes, he\'s open to AI / LLM / GenAI Engineer roles and available for full-time work.'],
+ [/project/,'Highlights: Dynavids (live AI video SaaS), a RAG Evaluation &amp; Observability Framework (RAGAS), EchoSocialy (Telegram automation), MultiSocially (antidetect browser) and the AI DevOps Assistant. See <a href="#projects">Projects</a>.'],
+ [/available|notice|open|join/,'Yes, he\'s open to AI / LLM / GenAI Engineer roles and available for full-time work with a 30-day notice period.'],
+ [/eval|ragas|judge|metric|quality|langsmith/,'He builds LLM evaluation into the workflow: RAGAS metrics (faithfulness, answer relevancy, context precision/recall) on golden and synthetic datasets, LLM-as-judge checks, LangSmith tracing and CI gates that fail a build when quality drops.'],
+ [/telegram|echosocial|telethon|automation/,'<b>EchoSocialy</b> is a Telegram automation backend (FastAPI, Telethon, MongoDB): account sessions, member/message extraction, scheduled campaigns and async simulator/deployment jobs.'],
+ [/multisocial|antidetect|browser|fingerprint|profile/,'<b>MultiSocially</b> is a MultiLogin/GoLogin-style antidetect browser: isolated profiles with their own fingerprint and proxy, a user API, and cloud plus local agents for Windows and macOS.'],
 ];
 const askBody=$('#askBody'),ask=$('#ask');
 const say=(h,who='bot')=>{const m=document.createElement('div');m.className='msg '+who;m.innerHTML=h;askBody.appendChild(m);askBody.scrollTop=askBody.scrollHeight};
@@ -880,7 +892,7 @@ const openAsk=o=>{ask.classList.toggle('open',o);if(o&&!greeted){greeted=true;sa
 $('#askFab').addEventListener('click',()=>openAsk(!ask.classList.contains('open')));
 $('#askClose').addEventListener('click',()=>openAsk(false));
 const q=t=>{say(t.replace(/</g,'&lt;'),'me');setTimeout(()=>say(answer(t)),350)};
-['Tell me about Dynavids','RAG experience?','Years of experience?','How to contact?'].forEach(c=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=c;b.onclick=()=>q(c);$('#chips').appendChild(b)});
+['Tell me about Dynavids','LLM evaluation?','RAG experience?','Notice period?','How to contact?'].forEach(c=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=c;b.onclick=()=>q(c);$('#chips').appendChild(b)});
 $('#askForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#askIn').value.trim();if(v){q(v);$('#askIn').value=''}});
 
 // command palette
@@ -889,10 +901,14 @@ const open=u=>()=>window.open(u,'_blank','noopener');
 const cmds=[
  ['fas fa-house','Go to Home',go('#home')],['fas fa-video','Go to Dynavids',go('#dynavids')],['fas fa-briefcase','Go to Experience',go('#experience')],
  ['fas fa-layer-group','Go to Projects',go('#projects')],['fab fa-github','Go to GitHub repos',go('#github')],['fas fa-code','Go to Stack',go('#skills')],['fas fa-envelope','Go to Contact',go('#contact')],
- ['fas fa-file-arrow-down','Download resume',open('Rahul_Gond_Resume.pdf')],['fas fa-play','Open Dynavids app',open('https://app.dynavids.com')],
+ ['fas fa-file-arrow-down','Choose a resume',()=>openRes(true)],['fas fa-play','Open Dynavids app',open('https://app.dynavids.com')],
  ['fab fa-linkedin','Open LinkedIn',open('https://www.linkedin.com/in/rg272000')],['fab fa-github','Open GitHub profile',open('https://github.com/Rhul27')],
  ['fas fa-paper-plane','Send email',()=>{location.href='mailto:27rg2000@gmail.com'}],['fas fa-copy','Copy email',()=>$('#copyEmail').click()],
  ['fas fa-circle-half-stroke','Toggle theme',()=>tb.click()],['fas fa-wand-magic-sparkles','Ask about Rahul',()=>openAsk(true)]];
+const resBg=$('#resBg');
+const openRes=o=>resBg.classList.toggle('open',o);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-resume]');if(t){e.preventDefault();openRes(true)}});
+resBg.addEventListener('click',e=>{const li=e.target.closest('li[data-href]');if(li){window.open(li.dataset.href,'_blank','noopener');openRes(false)}else if(e.target===resBg)openRes(false)});
 const palBg=$('#palBg'),palIn=$('#palIn'),palList=$('#palList');let sel=0,shown=cmds;
 const render=()=>{palList.innerHTML=shown.map((c,i)=>`<li class="${i===sel?'sel':''}" data-i="${i}"><i class="${c[0]}"></i>${c[1]}</li>`).join('')||'<li>No results</li>'};
 const openPal=o=>{palBg.classList.toggle('open',o);if(o){palIn.value='';shown=cmds;sel=0;render();setTimeout(()=>palIn.focus(),30)}};
@@ -903,7 +919,7 @@ palList.addEventListener('click',e=>{const li=e.target.closest('li[data-i]');if(
 palIn.addEventListener('input',()=>{const v=palIn.value.toLowerCase();shown=cmds.filter(c=>c[1].toLowerCase().includes(v));sel=0;render()});
 addEventListener('keydown',e=>{
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openPal(!palBg.classList.contains('open'));return}
-  if(e.key==='Escape'){openPal(false);openAsk(false)}
+  if(e.key==='Escape'){openPal(false);openAsk(false);openRes(false)}
   if(!palBg.classList.contains('open'))return;
   if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,shown.length-1);render()}
   if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);render()}
