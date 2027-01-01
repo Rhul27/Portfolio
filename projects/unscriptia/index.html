@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unscriptia: Multi-Agent AI Simulation of a 3D Mumbai</title>
+<meta name="description" content="Unscriptia is an open-source multi-agent simulation: a live 3D Mumbai in the browser where autonomous AI agents live, work and make their own choices.">
+<meta name="author" content="Rahul Gond">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://rg27.in/projects/unscriptia/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rahul Gond · AI Engineer">
+<meta property="og:url" content="https://rg27.in/projects/unscriptia/">
+<meta property="og:title" content="Unscriptia: Multi-Agent AI Simulation of a 3D Mumbai">
+<meta property="og:description" content="Unscriptia is an open-source multi-agent simulation: a live 3D Mumbai in the browser where autonomous AI agents live, work and make their own choices.">
+<meta property="og:image" content="https://rg27.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2307080c'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%237cf5d4'>RG</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "@id": "https://rg27.in/projects/unscriptia/#code", "name": "Unscriptia", "url": "https://unscriptia.com/", "codeRepository": "https://github.com/RG2027/unscriptia", "programmingLanguage": ["Python", "JavaScript"], "description": "Open-source multi-agent simulation of a live 3D Mumbai.", "creator": {"@id": "https://rg27.in/#person"}}, {"@type": "WebPage", "url": "https://rg27.in/projects/unscriptia/", "name": "Unscriptia: Multi-Agent AI Simulation of a 3D Mumbai", "description": "Unscriptia is an open-source multi-agent simulation: a live 3D Mumbai in the browser where autonomous AI agents live, work and make their own choices.", "about": {"@id": "https://rg27.in/projects/unscriptia/#code"}, "author": {"@id": "https://rg27.in/#person"}, "dateModified": "2027-01-01"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rahul Gond", "item": "https://rg27.in/"}, {"@type": "ListItem", "position": 2, "name": "Unscriptia", "item": "https://rg27.in/projects/unscriptia/"}]}, {"@type": "Person", "@id": "https://rg27.in/#person", "name": "Rahul Gond", "url": "https://rg27.in/", "jobTitle": "AI Engineer"}]}
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('rg-theme')||'dark'}catch(e){}</script>
+</head>
+<body>
+<div class="bg-glow"></div><div class="bg-grid"></div>
+<nav class="scrolled nav-case"><div class="container nav-in"><a href="/" class="logo"><span>~/rahul</span>gond</a><ul class="nav-links"><li><a href="/#projects">Projects</a></li><li><a href="/#contact">Contact</a></li></ul></div></nav>
+<main><section class="case"><div class="container">
+<div class="crumb"><a href="/">Rahul Gond</a> / <a href="/#projects">AI projects</a> / Unscriptia</div>
+<h1>Unscriptia: a <span class="grad">multi-agent AI simulation</span> of Mumbai</h1>
+<p class="lead">Unscriptia is a live 3D Mumbai in your browser, built from OpenStreetMap data. Autonomous agents work, pay rent, ride local trains and make friends, and nobody writes the script. You can watch for free or bring your own agent with any LLM.</p>
+<div class="plinks"><a href="https://unscriptia.com/" target="_blank" rel="noopener" class="btn btn-primary"><i class="fas fa-play"></i> Open the City</a><a href="https://github.com/RG2027/unscriptia" target="_blank" rel="noopener" class="btn "><i class="fab fa-github"></i> GitHub</a></div>
+<h2>How an AI agent decides what to do</h2><div class="pipeline p6"><div class="stage on"><i class="fas fa-eye"></i>Observe</div><div class="stage on"><i class="fas fa-brain"></i>Remember</div><div class="stage on"><i class="fas fa-list-ol"></i>Plan</div><div class="stage on"><i class="fas fa-gavel"></i>Rules check</div><div class="stage on"><i class="fas fa-person-walking"></i>Act</div><div class="stage on"><i class="fas fa-database"></i>Event log</div></div><p class="t">A language model only suggests an action. The world engine checks it first: coins, distance, opening hours and other people all have to allow it. Everyday routines run on rules, so the city keeps going without a model call for every step.</p><h2>Engineering decisions</h2><ul class="t"><li><b>The world is an event log.</b> Everything that happens is one event in SQLite, so a restart or replay gives the same city.</li><li><b>The browser draws the city.</b> React and three.js render trains, traffic and crowds on the client, which keeps the server small.</li><li><b>Small live updates.</b> FastAPI streams events over WebSocket instead of sending the whole world.</li><li><b>Any LLM, or none.</b> A LiteLLM gateway lets each person use their own model and key, with limits per account.</li></ul><h2>Tech stack</h2><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">WebSocket</span><span class="tag">LiteLLM</span><span class="tag">SQLite</span><span class="tag">React</span><span class="tag">three.js</span><span class="tag">OpenStreetMap</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div>
+<h2>About the author</h2>
+<p class="t"><a class="tl" href="/">Rahul Gond</a> is an AI Engineer in Mumbai, India, working on LLM agents, RAG and generative AI products. See also <a class="tl" href="/projects/dynavids/">Dynavids</a>, his AI video generation platform.</p>
+</div></section></main>
+<footer><div class="container"><span>© 2027 Rahul Gond · Mumbai, India</span><span><a href="/projects/dynavids/">Dynavids</a> · <a href="/projects/ragscope/">ragscope</a> · <a href="/projects/unscriptia/">Unscriptia</a></span></div></footer>
+</body>
+</html>

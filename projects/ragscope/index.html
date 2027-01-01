@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ragscope: Open-Source RAG Evaluation Framework (RAGAS)</title>
+<meta name="description" content="ragscope is an open-source Python framework to evaluate RAG pipelines with RAGAS metrics, LLM-as-judge rubrics, benchmarks and a CI quality gate.">
+<meta name="author" content="Rahul Gond">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://rg27.in/projects/ragscope/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rahul Gond · AI Engineer">
+<meta property="og:url" content="https://rg27.in/projects/ragscope/">
+<meta property="og:title" content="ragscope: Open-Source RAG Evaluation Framework (RAGAS)">
+<meta property="og:description" content="ragscope is an open-source Python framework to evaluate RAG pipelines with RAGAS metrics, LLM-as-judge rubrics, benchmarks and a CI quality gate.">
+<meta property="og:image" content="https://rg27.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2307080c'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%237cf5d4'>RG</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "@id": "https://rg27.in/projects/ragscope/#code", "name": "ragscope", "codeRepository": "https://github.com/RG2027/ragscope", "programmingLanguage": "Python", "description": "Open-source framework to evaluate, benchmark and trace RAG pipelines.", "creator": {"@id": "https://rg27.in/#person"}}, {"@type": "WebPage", "url": "https://rg27.in/projects/ragscope/", "name": "ragscope: Open-Source RAG Evaluation Framework (RAGAS)", "description": "ragscope is an open-source Python framework to evaluate RAG pipelines with RAGAS metrics, LLM-as-judge rubrics, benchmarks and a CI quality gate.", "about": {"@id": "https://rg27.in/projects/ragscope/#code"}, "author": {"@id": "https://rg27.in/#person"}, "dateModified": "2027-01-01"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rahul Gond", "item": "https://rg27.in/"}, {"@type": "ListItem", "position": 2, "name": "ragscope", "item": "https://rg27.in/projects/ragscope/"}]}, {"@type": "Person", "@id": "https://rg27.in/#person", "name": "Rahul Gond", "url": "https://rg27.in/", "jobTitle": "AI Engineer"}]}
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('rg-theme')||'dark'}catch(e){}</script>
+</head>
+<body>
+<div class="bg-glow"></div><div class="bg-grid"></div>
+<nav class="scrolled nav-case"><div class="container nav-in"><a href="/" class="logo"><span>~/rahul</span>gond</a><ul class="nav-links"><li><a href="/#projects">Projects</a></li><li><a href="/#contact">Contact</a></li></ul></div></nav>
+<main><section class="case"><div class="container">
+<div class="crumb"><a href="/">Rahul Gond</a> / <a href="/#projects">AI projects</a> / ragscope</div>
+<h1>ragscope: an open-source <span class="grad">RAG evaluation</span> framework</h1>
+<p class="lead">ragscope asks your RAG pipeline a fixed set of questions, scores the answers, saves the reason for every score, and fails your CI build when quality drops. Every prompt or retriever change is measured, not guessed.</p>
+<div class="plinks"><a href="https://github.com/RG2027/ragscope" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-github"></i> View on GitHub</a></div>
+<h2>How RAG evaluation works in ragscope</h2><div class="pipeline p5"><div class="stage on"><i class="fas fa-list-check"></i>Golden questions</div><div class="stage on"><i class="fas fa-robot"></i>Your RAG pipeline</div><div class="stage on"><i class="fas fa-scale-balanced"></i>Judge model</div><div class="stage on"><i class="fas fa-stethoscope"></i>Diagnosis</div><div class="stage on"><i class="fas fa-code-pull-request"></i>CI gate</div></div><p class="t">You write questions with the right answers. ragscope runs them through your pipeline, a judge model scores each answer, and the run is compared with your baseline.</p><h2>RAGAS metrics it scores</h2><ul class="t"><li><b>Faithfulness:</b> is every statement in the answer supported by the retrieved text?</li><li><b>Answer relevancy:</b> does the answer address the question?</li><li><b>Context precision:</b> did the search rank the useful text first?</li><li><b>Context recall:</b> did the search find everything the answer needs?</li><li><b>Your own rubrics:</b> LLM-as-judge checks for rules specific to your product.</li></ul><h2>More than a score</h2><ul class="t"><li><b>Diagnosis:</b> explains why a score is low, then tests what to change.</li><li><b>Benchmarks:</b> compares chunking, embeddings, search methods and re-ranking.</li><li><b>Synthetic test sets:</b> generates questions from your documents.</li><li><b>Traces:</b> records latency, tokens and cost for every step, with optional LangSmith tracing.</li><li><b>Reports:</b> HTML and Markdown, with the reason behind each score.</li></ul><h2>Try it without an API key</h2><p class="t">The quick start in the repository uses fake models, so the first run is free. ragscope is in early development (v0.1) and works with any OpenAI-compatible provider. Install it from GitHub, because the package named ragscope on PyPI is a different project.</p><h2>Tech stack</h2><div class="tags"><span class="tag">Python</span><span class="tag">RAGAS</span><span class="tag">LLM-as-judge</span><span class="tag">LangSmith</span><span class="tag">FastAPI</span><span class="tag">GitHub Actions</span></div>
+<h2>About the author</h2>
+<p class="t"><a class="tl" href="/">Rahul Gond</a> is an AI Engineer in Mumbai, India, working on LLM agents, RAG and generative AI products. See also <a class="tl" href="/projects/unscriptia/">Unscriptia</a>, his live multi-agent simulation.</p>
+</div></section></main>
+<footer><div class="container"><span>© 2027 Rahul Gond · Mumbai, India</span><span><a href="/projects/dynavids/">Dynavids</a> · <a href="/projects/ragscope/">ragscope</a> · <a href="/projects/unscriptia/">Unscriptia</a></span></div></footer>
+</body>
+</html>

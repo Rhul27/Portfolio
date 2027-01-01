@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynavids: How an AI Video Generation Pipeline Works</title>
+<meta name="description" content="Case study of Dynavids, an AI video generation platform: an 8-stage LLM pipeline that turns a topic, PDF or URL into a narrated explainer video.">
+<meta name="author" content="Rahul Gond">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://rg27.in/projects/dynavids/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rahul Gond · AI Engineer">
+<meta property="og:url" content="https://rg27.in/projects/dynavids/">
+<meta property="og:title" content="Dynavids: How an AI Video Generation Pipeline Works">
+<meta property="og:description" content="Case study of Dynavids, an AI video generation platform: an 8-stage LLM pipeline that turns a topic, PDF or URL into a narrated explainer video.">
+<meta property="og:image" content="https://rg27.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2307080c'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%237cf5d4'>RG</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "@id": "https://rg27.in/projects/dynavids/#app", "name": "Dynavids", "url": "https://dynavids.com/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "description": "AI video generation platform that turns a topic, PDF or URL into a narrated explainer video.", "creator": {"@id": "https://rg27.in/#person"}}, {"@type": "WebPage", "url": "https://rg27.in/projects/dynavids/", "name": "Dynavids: How an AI Video Generation Pipeline Works", "description": "Case study of Dynavids, an AI video generation platform: an 8-stage LLM pipeline that turns a topic, PDF or URL into a narrated explainer video.", "about": {"@id": "https://rg27.in/projects/dynavids/#app"}, "author": {"@id": "https://rg27.in/#person"}, "dateModified": "2027-01-01"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rahul Gond", "item": "https://rg27.in/"}, {"@type": "ListItem", "position": 2, "name": "Dynavids", "item": "https://rg27.in/projects/dynavids/"}]}, {"@type": "Person", "@id": "https://rg27.in/#person", "name": "Rahul Gond", "url": "https://rg27.in/", "jobTitle": "AI Engineer"}]}
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('rg-theme')||'dark'}catch(e){}</script>
+</head>
+<body>
+<div class="bg-glow"></div><div class="bg-grid"></div>
+<nav class="scrolled nav-case"><div class="container nav-in"><a href="/" class="logo"><span>~/rahul</span>gond</a><ul class="nav-links"><li><a href="/#projects">Projects</a></li><li><a href="/#contact">Contact</a></li></ul></div></nav>
+<main><section class="case"><div class="container">
+<div class="crumb"><a href="/">Rahul Gond</a> / <a href="/#projects">AI projects</a> / Dynavids</div>
+<h1>Dynavids: an <span class="grad">AI video generation</span> platform</h1>
+<p class="lead">Dynavids turns a topic, PDF or URL into a narrated, motion-graphics explainer video of up to 10 minutes. I founded it in June 2026 and built the whole product: the multi-model LLM pipeline, the async backend, billing and rendering.</p>
+<div class="plinks"><a href="https://app.dynavids.com/" target="_blank" rel="noopener" class="btn btn-primary"><i class="fas fa-play"></i> Open App</a><a href="https://dynavids.com/" target="_blank" rel="noopener" class="btn "><i class="fas fa-globe"></i> Website</a></div>
+<div class="fmetrics"><div><b class="grad">400+</b><span>users</span></div><div><b class="grad">1,000+</b><span>videos generated</span></div><div><b class="grad">10+</b><span>LLMs routed</span></div><div><b class="grad">10 min</b><span>maximum video length</span></div></div><h2>The 8-stage generative AI pipeline</h2><p class="t">A single prompt cannot produce a good ten-minute video, so the work is split into stages. Each stage has its own model, its own checks and its own saved result.</p><div class="pipeline "><div class="stage on"><i class="fas fa-magnifying-glass"></i>Research</div><div class="stage on"><i class="fas fa-pen-nib"></i>Script</div><div class="stage on"><i class="fas fa-microphone-lines"></i>Narration</div><div class="stage on"><i class="fas fa-palette"></i>Visuals</div><div class="stage on"><i class="fas fa-table-cells"></i>Scenes</div><div class="stage on"><i class="fas fa-wand-magic-sparkles"></i>Motion</div><div class="stage on"><i class="fas fa-eye"></i>Preview</div><div class="stage on"><i class="fas fa-film"></i>Render</div></div><h2>What makes it reliable</h2><div class="fgrid">
+        <div class="fitem"><h4><i class="fas fa-route"></i>Multi-model routing</h4><p>10+ LLMs via OpenRouter with per-stage model selection, quality profiles and automatic retries.</p></div>
+        <div class="fitem"><h4><i class="fas fa-coins"></i>Cost-aware by design</h4><p>Token and cost accounting at every stage, feeding credit-based billing.</p></div>
+        <div class="fitem"><h4><i class="fas fa-shield-halved"></i>Grounded &amp; guarded</h4><p>Ingests PDFs, images, websites and GitHub repos, with prompt-injection guardrails and schema-validated outputs.</p></div>
+        <div class="fitem"><h4><i class="fas fa-gears"></i>Async job engine</h4><p>FastAPI + Celery/Redis with persistent job state, queue isolation and stage-level regeneration.</p></div>
+        <div class="fitem"><h4><i class="fas fa-user-check"></i>Human-in-the-loop</h4><p>Auto mode or review and approve each stage, so users control quality without starting over.</p></div>
+        <div class="fitem"><h4><i class="fas fa-clapperboard"></i>Programmatic motion</h4><p>Reusable visual primitives, camera moves and layout validation, rendered with Playwright + FFmpeg.</p></div>
+      </div>
+      <h2>Why rendering runs on Modal</h2><p class="t">GPU rendering and Whisper transcription need far more power than the rest of the app, but only for short bursts. They run on Modal, so the main server stays small and the GPU is paid for only while it works.</p><h2>Tech stack</h2><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">MongoDB</span><span class="tag">OpenRouter</span><span class="tag">Modal</span><span class="tag">Whisper</span><span class="tag">Playwright</span><span class="tag">FFmpeg</span><span class="tag">OpenCV</span><span class="tag">Cloudflare R2</span><span class="tag">React</span></div>
+<h2>About the author</h2>
+<p class="t"><a class="tl" href="/">Rahul Gond</a> is an AI Engineer in Mumbai, India, working on LLM agents, RAG and generative AI products. See also <a class="tl" href="/projects/ragscope/">ragscope</a>, his open-source RAG evaluation framework.</p>
+</div></section></main>
+<footer><div class="container"><span>© 2027 Rahul Gond · Mumbai, India</span><span><a href="/projects/dynavids/">Dynavids</a> · <a href="/projects/ragscope/">ragscope</a> · <a href="/projects/unscriptia/">Unscriptia</a></span></div></footer>
+</body>
+</html>
