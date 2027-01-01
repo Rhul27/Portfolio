@@ -186,7 +186,7 @@
           <div>
             <h3><a href="/projects/dynavids/">Dynavids: AI Video Generation Platform</a></h3>
             <p>Turns a topic, PDF or URL into a narrated, motion-graphics explainer video of up to 10 minutes, with research, script, voiceover and rendering done end to end.</p>
-            <ul><li>8-stage pipeline routing 10+ LLMs and VLMs via OpenRouter, with fallback models</li><li>Token and cost tracking at every stage, feeding credit-based billing</li><li>FastAPI, Celery/Redis and MongoDB; GPU rendering and Whisper on Modal</li><li>Preview and edit before render, prompt-injection guardrails, per-user data isolation</li></ul>
+            <ul><li>8-stage pipeline routing 10+ LLMs and VLMs via OpenRouter, with fallback models</li><li>Token and cost tracking at every stage, feeding credit-based billing</li><li>FastAPI, Celery/Redis and MongoDB; video rendering on Modal, with GPU speech and Whisper</li><li>Preview and edit before render, prompt-injection guardrails, per-user data isolation</li></ul>
             <div class="tags"><span class="tag">OpenRouter</span><span class="tag">FastAPI</span><span class="tag">Celery</span><span class="tag">Modal</span><span class="tag">FFmpeg</span><span class="tag">React</span></div>
             <div class="plinks"><a href="https://app.dynavids.com/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Open App</a><a href="https://dynavids.com/" target="_blank" rel="noopener" class="btn btn-sm"><i class="fas fa-globe"></i> Website</a><a href="/projects/dynavids/" class="btn btn-sm">Case study</a></div>
           </div>
@@ -434,7 +434,7 @@ tt.addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}
 
 // ask about rahul (rule-based)
 const KB=[
- [/dynavids|video|founder|startup/,'Rahul founded <b>Dynavids</b>, a live AI video-generation SaaS. It has an 8-stage multi-model LLM pipeline (10+ LLMs via OpenRouter), FastAPI + Celery/Redis, credit billing, and GPU rendering on Modal; 400+ users and 1,000+ videos. <a href="https://dynavids.com/" target="_blank">Website</a> · <a href="https://app.dynavids.com/" target="_blank">App</a>.'],
+ [/dynavids|video|founder|startup/,'Rahul founded <b>Dynavids</b>, a live AI video-generation SaaS. It has an 8-stage multi-model LLM pipeline (10+ LLMs via OpenRouter), FastAPI + Celery/Redis, credit billing, and rendering on Modal; 400+ users and 1,000+ videos. <a href="https://dynavids.com/" target="_blank">Website</a> · <a href="https://app.dynavids.com/" target="_blank">App</a>.'],
  [/ragscope/,'<b>ragscope</b> is his open-source RAG evaluation framework: RAGAS metrics with reasons, LLM-as-judge rubrics, low-score diagnosis, benchmarks, reports and a CI gate. <a href="https://github.com/RG2027/ragscope" target="_blank">GitHub</a>'],
  [/rag|retriev|vector|embedd/,'He builds RAG in production at Earnestroi (grounding trading agents in market data) and evaluates it with <a href="https://github.com/RG2027/ragscope" target="_blank">ragscope</a>, his open-source RAG evaluation framework (RAGAS faithfulness, answer relevancy, context precision/recall, LLM-as-judge, CI gates). Vector DBs: Qdrant, Pinecone, ChromaDB.'],
  [/agent|langgraph|langchain|multi/,'Agents are his core strength. He builds LangGraph/LangChain agents with tool calling, structured outputs and shared state, e.g. trading-analysis agents at Earnestroi and the autonomous agents of <a href="https://unscriptia.com/" target="_blank">Unscriptia</a>.'],
